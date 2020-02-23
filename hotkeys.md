@@ -29,3 +29,5 @@ Privacypolicy | CTRL + P
 Credits | CTRL + H
 
 Language | CTRL + L
+
+DEBUG | CTRL + D
